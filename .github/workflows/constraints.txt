@@ -41,7 +41,7 @@ dependency-groups==1.3.1
     # via nox
 distlib==0.4.0
     # via virtualenv
-dulwich==1.2.1
+dulwich==1.2.22
     # via poetry
 exceptiongroup==1.3.1
     # via anyio
